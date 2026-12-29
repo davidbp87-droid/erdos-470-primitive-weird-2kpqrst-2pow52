@@ -1,0 +1,183 @@
+# Interval census (2^49,2^52], 50 shards by k/p-range, nice -n 10
+# Totals: cand=2276519930 greedy=1777202631 rand=499317293 exact=6 exactsemi=0 nonprim=0 terms=6
+## k1
+k=1 cand_k=0 terms=0
+DONE X=4503599627370496 XLO=562949953421312 cand=0 greedy=0 rand=0 exact=0 exactsemi=0 nonprim=0 terms=0
+## k2phi
+k=2 cand_k=0 terms=0
+DONE X=4503599627370496 XLO=562949953421312 cand=0 greedy=0 rand=0 exact=0 exactsemi=0 nonprim=0 terms=0
+## k2plo
+k=2 cand_k=47992025 terms=5
+DONE X=4503599627370496 XLO=562949953421312 cand=47992025 greedy=35813650 rand=12178370 exact=5 exactsemi=0 nonprim=0 terms=5
+## k3phi
+k=3 cand_k=312312693 terms=0
+DONE X=4503599627370496 XLO=562949953421312 cand=312312693 greedy=253052380 rand=59260313 exact=0 exactsemi=0 nonprim=0 terms=0
+## k3plo
+k=3 cand_k=377790291 terms=0
+DONE X=4503599627370496 XLO=562949953421312 cand=377790291 greedy=356673248 rand=21117043 exact=0 exactsemi=0 nonprim=0 terms=0
+## k4p37
+k=4 cand_k=224086463 terms=0
+DONE X=4503599627370496 XLO=562949953421312 cand=224086463 greedy=196750401 rand=27336062 exact=0 exactsemi=0 nonprim=0 terms=0
+## k4p41
+k=4 cand_k=146191967 terms=0
+DONE X=4503599627370496 XLO=562949953421312 cand=146191967 greedy=119482364 rand=26709603 exact=0 exactsemi=0 nonprim=0 terms=0
+## k4p43
+k=4 cand_k=121001947 terms=0
+DONE X=4503599627370496 XLO=562949953421312 cand=121001947 greedy=95177472 rand=25824475 exact=0 exactsemi=0 nonprim=0 terms=0
+## k4p47
+k=4 cand_k=107358704 terms=0
+DONE X=4503599627370496 XLO=562949953421312 cand=107358704 greedy=81031500 rand=26327204 exact=0 exactsemi=0 nonprim=0 terms=0
+## k4p53
+k=4 cand_k=62439023 terms=0
+DONE X=4503599627370496 XLO=562949953421312 cand=62439023 greedy=45551897 rand=16887126 exact=0 exactsemi=0 nonprim=0 terms=0
+## k4p59
+k=4 cand_k=66163871 terms=0
+DONE X=4503599627370496 XLO=562949953421312 cand=66163871 greedy=46545071 rand=19618800 exact=0 exactsemi=0 nonprim=0 terms=0
+## k4p61
+k=4 cand_k=52316240 terms=0
+DONE X=4503599627370496 XLO=562949953421312 cand=52316240 greedy=35656843 rand=16659397 exact=0 exactsemi=0 nonprim=0 terms=0
+## k4phi
+k=4 cand_k=43315800 terms=0
+DONE X=4503599627370496 XLO=562949953421312 cand=43315800 greedy=26972943 rand=16342857 exact=0 exactsemi=0 nonprim=0 terms=0
+## k4psmall
+k=4 cand_k=0 terms=0
+DONE X=4503599627370496 XLO=562949953421312 cand=0 greedy=0 rand=0 exact=0 exactsemi=0 nonprim=0 terms=0
+## k5p101
+k=5 cand_k=60085429 terms=0
+DONE X=4503599627370496 XLO=562949953421312 cand=60085429 greedy=42780093 rand=17305336 exact=0 exactsemi=0 nonprim=0 terms=0
+## k5p103
+k=5 cand_k=59495011 terms=0
+DONE X=4503599627370496 XLO=562949953421312 cand=59495011 greedy=41841711 rand=17653300 exact=0 exactsemi=0 nonprim=0 terms=0
+## k5p107
+k=5 cand_k=55537718 terms=0
+DONE X=4503599627370496 XLO=562949953421312 cand=55537718 greedy=38153279 rand=17384439 exact=0 exactsemi=0 nonprim=0 terms=0
+## k5p109
+k=5 cand_k=54169525 terms=0
+DONE X=4503599627370496 XLO=562949953421312 cand=54169525 greedy=36878145 rand=17291380 exact=0 exactsemi=0 nonprim=0 terms=0
+## k5p113
+k=5 cand_k=51950198 terms=0
+DONE X=4503599627370496 XLO=562949953421312 cand=51950198 greedy=34871419 rand=17078779 exact=0 exactsemi=0 nonprim=0 terms=0
+## k5p127
+k=5 cand_k=44558846 terms=1
+DONE X=4503599627370496 XLO=562949953421312 cand=44558846 greedy=29544962 rand=15013883 exact=1 exactsemi=0 nonprim=0 terms=1
+## k5p131
+k=5 cand_k=42832721 terms=0
+DONE X=4503599627370496 XLO=562949953421312 cand=42832721 greedy=28089887 rand=14742834 exact=0 exactsemi=0 nonprim=0 terms=0
+## k5p137
+k=5 cand_k=39990898 terms=0
+DONE X=4503599627370496 XLO=562949953421312 cand=39990898 greedy=25515733 rand=14475165 exact=0 exactsemi=0 nonprim=0 terms=0
+## k5p139
+k=5 cand_k=37922265 terms=0
+DONE X=4503599627370496 XLO=562949953421312 cand=37922265 greedy=23941125 rand=13981140 exact=0 exactsemi=0 nonprim=0 terms=0
+## k5p149
+k=5 cand_k=26967015 terms=0
+DONE X=4503599627370496 XLO=562949953421312 cand=26967015 greedy=16160049 rand=10806966 exact=0 exactsemi=0 nonprim=0 terms=0
+## k5p151
+k=5 cand_k=23107784 terms=0
+DONE X=4503599627370496 XLO=562949953421312 cand=23107784 greedy=13926143 rand=9181641 exact=0 exactsemi=0 nonprim=0 terms=0
+## k5p157
+k=5 cand_k=17464919 terms=0
+DONE X=4503599627370496 XLO=562949953421312 cand=17464919 greedy=10337544 rand=7127375 exact=0 exactsemi=0 nonprim=0 terms=0
+## k5p163
+k=5 cand_k=13136812 terms=0
+DONE X=4503599627370496 XLO=562949953421312 cand=13136812 greedy=7703487 rand=5433325 exact=0 exactsemi=0 nonprim=0 terms=0
+## k5p167
+k=5 cand_k=10640454 terms=0
+DONE X=4503599627370496 XLO=562949953421312 cand=10640454 greedy=6251954 rand=4388500 exact=0 exactsemi=0 nonprim=0 terms=0
+## k5p173
+k=5 cand_k=8187703 terms=0
+DONE X=4503599627370496 XLO=562949953421312 cand=8187703 greedy=4742675 rand=3445028 exact=0 exactsemi=0 nonprim=0 terms=0
+## k5p179
+k=5 cand_k=5994354 terms=0
+DONE X=4503599627370496 XLO=562949953421312 cand=5994354 greedy=3399480 rand=2594874 exact=0 exactsemi=0 nonprim=0 terms=0
+## k5p181
+k=5 cand_k=4671892 terms=0
+DONE X=4503599627370496 XLO=562949953421312 cand=4671892 greedy=2658015 rand=2013877 exact=0 exactsemi=0 nonprim=0 terms=0
+## k5p191
+k=5 cand_k=2664951 terms=0
+DONE X=4503599627370496 XLO=562949953421312 cand=2664951 greedy=1422160 rand=1242791 exact=0 exactsemi=0 nonprim=0 terms=0
+## k5p193
+k=5 cand_k=1879865 terms=0
+DONE X=4503599627370496 XLO=562949953421312 cand=1879865 greedy=1005410 rand=874455 exact=0 exactsemi=0 nonprim=0 terms=0
+## k5p197
+k=5 cand_k=1109694 terms=0
+DONE X=4503599627370496 XLO=562949953421312 cand=1109694 greedy=595744 rand=513950 exact=0 exactsemi=0 nonprim=0 terms=0
+## k5p199
+k=5 cand_k=709342 terms=0
+DONE X=4503599627370496 XLO=562949953421312 cand=709342 greedy=390596 rand=318746 exact=0 exactsemi=0 nonprim=0 terms=0
+## k5p47
+k=5 cand_k=0 terms=0
+DONE X=4503599627370496 XLO=562949953421312 cand=0 greedy=0 rand=0 exact=0 exactsemi=0 nonprim=0 terms=0
+## k5p53
+k=5 cand_k=0 terms=0
+DONE X=4503599627370496 XLO=562949953421312 cand=0 greedy=0 rand=0 exact=0 exactsemi=0 nonprim=0 terms=0
+## k5p59
+k=5 cand_k=0 terms=0
+DONE X=4503599627370496 XLO=562949953421312 cand=0 greedy=0 rand=0 exact=0 exactsemi=0 nonprim=0 terms=0
+## k5p61
+k=5 cand_k=0 terms=0
+DONE X=4503599627370496 XLO=562949953421312 cand=0 greedy=0 rand=0 exact=0 exactsemi=0 nonprim=0 terms=0
+## k5p67
+k=5 cand_k=0 terms=0
+DONE X=4503599627370496 XLO=562949953421312 cand=0 greedy=0 rand=0 exact=0 exactsemi=0 nonprim=0 terms=0
+## k5p71
+k=5 cand_k=0 terms=0
+DONE X=4503599627370496 XLO=562949953421312 cand=0 greedy=0 rand=0 exact=0 exactsemi=0 nonprim=0 terms=0
+## k5p73
+k=5 cand_k=0 terms=0
+DONE X=4503599627370496 XLO=562949953421312 cand=0 greedy=0 rand=0 exact=0 exactsemi=0 nonprim=0 terms=0
+## k5p79
+k=5 cand_k=4645257 terms=0
+DONE X=4503599627370496 XLO=562949953421312 cand=4645257 greedy=3857870 rand=787387 exact=0 exactsemi=0 nonprim=0 terms=0
+## k5p83
+k=5 cand_k=29081881 terms=0
+DONE X=4503599627370496 XLO=562949953421312 cand=29081881 greedy=23248350 rand=5833531 exact=0 exactsemi=0 nonprim=0 terms=0
+## k5p89
+k=5 cand_k=53921840 terms=0
+DONE X=4503599627370496 XLO=562949953421312 cand=53921840 greedy=41028457 rand=12893383 exact=0 exactsemi=0 nonprim=0 terms=0
+## k5p97
+k=5 cand_k=60012640 terms=0
+DONE X=4503599627370496 XLO=562949953421312 cand=60012640 greedy=43469352 rand=16543288 exact=0 exactsemi=0 nonprim=0 terms=0
+## k5phi
+k=5 cand_k=823471 terms=0
+DONE X=4503599627370496 XLO=562949953421312 cand=823471 greedy=423949 rand=399522 exact=0 exactsemi=0 nonprim=0 terms=0
+## k5psmall
+k=5 cand_k=0 terms=0
+DONE X=4503599627370496 XLO=562949953421312 cand=0 greedy=0 rand=0 exact=0 exactsemi=0 nonprim=0 terms=0
+## k6
+k=6 cand_k=3988421 terms=0
+DONE X=4503599627370496 XLO=562949953421312 cand=3988421 greedy=2257273 rand=1731148 exact=0 exactsemi=0 nonprim=0 terms=0
+## k7up
+k=7 cand_k=0 terms=0
+k=8 cand_k=0 terms=0
+k=9 cand_k=0 terms=0
+k=10 cand_k=0 terms=0
+k=11 cand_k=0 terms=0
+k=12 cand_k=0 terms=0
+k=13 cand_k=0 terms=0
+k=14 cand_k=0 terms=0
+k=15 cand_k=0 terms=0
+k=16 cand_k=0 terms=0
+k=17 cand_k=0 terms=0
+k=18 cand_k=0 terms=0
+k=19 cand_k=0 terms=0
+k=20 cand_k=0 terms=0
+k=21 cand_k=0 terms=0
+k=22 cand_k=0 terms=0
+k=23 cand_k=0 terms=0
+k=24 cand_k=0 terms=0
+k=25 cand_k=0 terms=0
+k=26 cand_k=0 terms=0
+k=27 cand_k=0 terms=0
+k=28 cand_k=0 terms=0
+k=29 cand_k=0 terms=0
+k=30 cand_k=0 terms=0
+k=31 cand_k=0 terms=0
+k=32 cand_k=0 terms=0
+k=33 cand_k=0 terms=0
+k=34 cand_k=0 terms=0
+k=35 cand_k=0 terms=0
+k=36 cand_k=0 terms=0
+k=37 cand_k=0 terms=0
+k=38 cand_k=0 terms=0
+DONE X=4503599627370496 XLO=562949953421312 cand=0 greedy=0 rand=0 exact=0 exactsemi=0 nonprim=0 terms=0
